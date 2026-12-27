@@ -1,0 +1,63 @@
+# User-supplied game and derived payloads
+Game Files/
+*.exe
+*.dll
+*.data
+*.dict
+*.dds
+*.bik
+*.xwb
+*.xex
+*.dmp
+*.mdmp
+*.sav
+*.obj
+*.fbx
+*.gltf
+*.glb
+
+# Generated outputs and local backups
+build/
+dist/
+built/
+originals/
+exports/
+baselines/
+validation/
+backups/
+snapshots/
+logs/
+*.log
+*.bak
+*.pre-*
+
+# Reverse-engineering databases and captures
+*.gpr
+*.rep/
+*.snapshot
+*.trace
+*.bin
+*.o
+
+# Dependencies and environments
+node_modules/
+.builddeps/
+research_deps/
+research_refs/
+tools/toolchains/
+tools/ghidra/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime-generated learning/probe state
+FoFDev-mysterio-actions.tsv
+FoFDev-event-probe/

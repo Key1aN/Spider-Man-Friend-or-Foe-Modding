@@ -1,0 +1,16 @@
+* text=auto
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.cpp text eol=lf
+*.h text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.md text eol=lf
+*.tsv text eol=lf
+*.ini text eol=crlf
+
+# Preserve upstream/generated formatting without treating it as a project error.
+FoFModelViewer/web/viewer.bundle.js -whitespace
+debug-menu/vendor/** -whitespace
+debug-menu/research-tools/registry-*.tsv -whitespace

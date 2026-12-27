@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Friend or Foe Model Viewer</title>
+  <link rel="stylesheet" href="style.css">
+  <script>window.addEventListener('error',e=>{const t=document.getElementById('toast');if(t){t.textContent=e.message||'Viewer startup failed';t.style.display='block'}});window.addEventListener('unhandledrejection',e=>{const t=document.getElementById('toast');if(t){t.textContent=String(e.reason);t.style.display='block'}})</script>
+</head>
+<body>
+  <aside>
+    <header><div class="mark">FF</div><div><h1>Model Viewer</h1><p id="gamePath">Finding the game…</p></div></header>
+    <label class="search"><span>⌕</span><input id="search" placeholder="Search characters"></label>
+    <div id="models" class="models"></div>
+  </aside>
+  <main>
+    <div id="stage"></div>
+    <div class="topbar"><div><strong id="title">Select a character</strong><span id="stats"></span></div><button id="reset">Reset view</button></div>
+    <section class="animations">
+      <div class="anim-head"><div><h2>Animations</h2><p id="animHint">Choose a model to see its clips.</p></div><div class="controls"><button id="play" disabled>▶</button><label>Speed <select id="speed"><option>.5×</option><option selected>1×</option><option>1.5×</option><option>2×</option></select></label><label><input id="loop" type="checkbox" checked> Loop</label></div></div>
+      <div id="clips" class="clips"></div>
+    </section>
+    <div id="loading"><div class="spinner"></div><span>Loading model…</span></div>
+    <div id="toast"></div>
+  </main>
+    <script src="viewer.bundle.js?v=23"></script>
+</body>
+</html>
